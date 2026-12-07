@@ -4,7 +4,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://AmitK247.github.io/portfolio",
+  "homepage": "https://amitkf24x67.github.io/portfolio",
 
   "scripts": {
     "predeploy": "npm run build",
