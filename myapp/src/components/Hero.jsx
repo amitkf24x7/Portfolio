@@ -23,6 +23,12 @@ const Hero = () => {
       items-center
       justify-center
       overflow-hidden
+      min-h-screen
+      w-full
+      flex-col
+      px-6
+      pt-28
+      pb-32
       "
     >
       <div className="aurora" />
@@ -33,15 +39,15 @@ const Hero = () => {
           Open To Data Engineering Opportunities
         </span>
 
-        <h1 className="hero-title mt-8">
+        <h1 className="hero-title mt-8 text-5xl md:text-7xl font-extrabold text-white drop-shadow-lg">
           {profile.name}
         </h1>
 
-        <h2 className="text-2xl text-cyan-400 mt-5">
+        <h2 className="text-2xl text-cyan-400 mt-5 mt-6 text-xl md:text-3xl font-semibold drop-shadow-md">
           Data Engineer | AWS | Snowflake | PySpark
         </h2>
 
-        <p className="max-w-3xl mt-8 text-slate-400 mx-auto">
+        <p className="max-w-3xl mt-8 text-base md:text-xl text-white font-medium opacity-95 leading-relaxed drop-shadow-md">
           {profile.tagline}
         </p>
 
